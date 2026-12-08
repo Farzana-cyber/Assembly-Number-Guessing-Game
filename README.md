@@ -8,7 +8,7 @@ In this game, the computer selects a secret number. The user tries to guess it. 
 
 ## What is in this Repository?
 
-- TodayProject.asm - Main source code
+- Number_Guessing_Game.asm - Main source code
 - Number Guessing Game.html - Landing page of the project
 - PPT_Number_Guessing_Game.pptx - Project Presentation
 - Number_Guessing_Game_Documentation.docx - Complete Documentation
